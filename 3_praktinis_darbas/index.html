@@ -49,8 +49,9 @@
             <div class="col-2">
                 <div class="row">
 
-                    <button class="btn-subtle theme-secondary p-10" type="button" data-bs-toggle="drawer"
-                        data-bs-target="#drawer_layers" aria-controls="drawer_layers">
+                    <button id="layers_btn" class="btn-subtle theme-secondary position-absolute top-0 end-0 p-1 w-10"
+                        type="button" data-bs-toggle="drawer" data-bs-target="#drawer_layers"
+                        aria-controls="drawer_layers">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
                             class="bi bi-layers" viewBox="0 0 16 16">
                             <path
@@ -67,22 +68,88 @@
                                 aria-label="Close"></button>
                         </div>
                         <div class="drawer-body">
-                            <p>Sluoksnių sąrašas</p>
+                            <div class="row h-75">
+                                <p>Sluoksnių sąrašas</p>
+                                <div class="form-field">
+                                    <input type="checkbox" id="mze_infrastruktura" class="check" />
+                                    <label for="mze_infrastruktura">Žaliųjų erdvių infrastruktūra</label>
+                                </div>
+                                <div class="form-field">
+                                    <input type="checkbox" id="mze_takai" class="check" />
+                                    <label for="mze_takai">Žaliųjų erdvių takai</label>
+                                </div>
+                            </div>
+                            <div class="row align-items-center h-25">
+                                <div class="row">
+                                    <h6>Pagrindo žemėlapiai</h6>
+                                </div>
+                                <div class="row">
+                                    <div class="col">
+                                        <button id="basemaps_btn"
+                                            class="btn-subtle theme-inverse  p-1 position-relative" type="button"
+                                            data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
+                                            aria-controls="drawer_basemap_layers">
+                                            <img src="img/grey.png" class="img-fluid" alt="Pagrindo žemėlapis">
+                                            <div id="tekstas_basemaps">
+                                                Apžvalginis
+                                            </div>
+                                        </button>
+                                    </div>
+                                    <div class="col">
+                                        <button id="basemaps_btn"
+                                            class="btn-subtle theme-inverse  p-1 position-relative" type="button"
+                                            data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
+                                            aria-controls="drawer_basemap_layers">
+                                            <img src="img/topo.png" class="img-fluid" alt="Pagrindo žemėlapis">
+                                            <div id="tekstas_basemaps">
+                                                Topografinis
+                                            </div>
+                                        </button>
+                                    </div>
+                                    <div class="col">
+                                        <button id="basemaps_btn"
+                                            class="btn-subtle theme-inverse  p-1 position-relative" type="button"
+                                            data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
+                                            aria-controls="drawer_basemap_layers">
+                                            <img src="img/outdoor.png" class="img-fluid" alt="Pagrindo žemėlapis">
+                                            <div id="tekstas_basemaps">
+                                                Lauko<br>sąlygų
+                                            </div>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </dialog>
                 </div>
 
-                <div class="row position-absolute bottom-0 end-0 mb-10 me-3">
+                <!-- Nebereikia jei nebedarysi keliu atskiru stalciu -->
 
-                    <button id = "basemaps" class="btn-subtle theme-inverse  p-1 position-relative" type="button">
+                <!-- <div class="row position-absolute bottom-0 end-0 mb-10 me-3">
+
+                    <button id = "basemaps_btn" class="btn-subtle theme-inverse  p-1 position-relative" type="button" data-bs-toggle="drawer"
+                        data-bs-target="#drawer_basemap_layers" aria-controls="drawer_basemap_layers">
                         <img src="img/grey.png" class="img-fluid"
                             alt="Pagrindo žemėlapis">
                             <div id="tekstas_basemaps">
                                 Pagrindo<br>žemėlapis
                             </div>
                     </button>
+
+                     <dialog class="drawer drawer-end drawer-translucent" data-bs-scroll="true" data-bs-backdrop="false"
+                        id="drawer_basemap_layers" aria-labelledby="drawerScrollingLabel">
+                        <div class="drawer-header">
+                            <h5 class="drawer-title" id="drawerScrollingLabel">Sluoksnių valdymas</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="drawer"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="drawer-body">
+                            <p>Sluoksnių sąrašas</p>
+                        </div>
+                    </dialog>
                    
-                </div>
+                </div> -->
+
             </div>
 
         </div>

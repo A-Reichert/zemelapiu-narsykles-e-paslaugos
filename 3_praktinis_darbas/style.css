@@ -13,7 +13,7 @@ html, body {
 }
 
 #drawer_layers {
-    height: 80%;
+    height: 93%;
 }
 
 .row {
@@ -22,12 +22,19 @@ html, body {
 
 #logo,
 button,
-.drawer {
+.drawer,
+input,
+label {
     pointer-events: auto;
 }
 
-#basemaps {
+#basemaps_btn {
     width: 6rem;
+}
+
+#layers_btn {
+    margin-top: 1rem;
+    margin-right: 1rem;
 }
 
 #tekstas_basemaps {
