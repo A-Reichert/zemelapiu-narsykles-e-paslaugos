@@ -50,9 +50,11 @@ label,
      position: absolute;
 }
 #image {
-    height: 10%;
+   
+    position: relative;
+    bottom: 6rem;
     width: 70%;
-    position: absolute;
-    bottom: 10px;
-    left: 50%;
+    left: 15%;
+    right: 15%;
+    
 }
