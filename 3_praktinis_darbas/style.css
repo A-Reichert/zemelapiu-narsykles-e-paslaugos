@@ -1,4 +1,38 @@
-html, body, .container-fluid {
+html, body {
     height: 100%;
 
+}
+
+#map {
+    height: 100%;
+}
+
+#logo {
+    margin:3%;
+    width: 40%;
+}
+
+#drawer_layers {
+    height: 80%;
+}
+
+.row {
+    pointer-events: none;
+}
+
+#logo,
+button,
+.drawer {
+    pointer-events: auto;
+}
+
+#basemaps {
+    width: 6rem;
+}
+
+#tekstas_basemaps {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
