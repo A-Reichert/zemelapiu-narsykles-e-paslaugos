@@ -41,8 +41,14 @@
 
 
             <div class="col-8">
-                <div class="row"></div>
-
+                <div id = "title" class="row fs-xl">
+                    
+                        Vilniaus miesto žaliosios erdvės
+        
+                </div>
+                <div id = "image" class="row">
+                    <img src="img/mze.png" class="img-fluid opacity-50" alt="Žaliosios erdvės">
+                </div>
             </div>
 
 
@@ -69,15 +75,80 @@
                         </div>
                         <div class="drawer-body">
                             <div class="row h-75">
-                                <p>Sluoksnių sąrašas</p>
-                                <div class="form-field">
-                                    <input type="checkbox" id="mze_infrastruktura" class="check" />
-                                    <label for="mze_infrastruktura">Žaliųjų erdvių infrastruktūra</label>
+
+
+
+
+
+                                <div class="accordion accordion-gap">
+                                    <details class="accordion-item">
+                                        <summary class="accordion-header">
+                                            Vilniaus m. žaliosios erdvės
+                                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m2 5 6 6 6-6" />
+                                            </svg>
+                                        </summary>
+                                        <div class="accordion-body">
+                                            <div class="form-field">
+                                                <input type="checkbox" id="mze" class="check" />
+                                                <label for="mze_takai">Vilniaus m. žaliosios erdvės</label>
+                                            </div>
+                                        </div>
+                                    </details>
+                                    <details class="accordion-item">
+                                        <summary class="accordion-header">
+                                            Žaliųjų erdvių infrastruktūra
+                                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m2 5 6 6 6-6" />
+                                            </svg>
+                                        </summary>
+                                        <div class="accordion-body">
+                                            <div class="form-field">
+                                                <input type="checkbox" id="mze_infrastruktura" class="check" />
+                                                <label for="mze_infrastruktura">Patogumai ir socialinė
+                                                    infrastruktūra</label>
+                                            </div>
+                                            <div class="form-field">
+                                                <input type="checkbox" id="mze_takai" class="check" />
+                                                <label for="mze_takai">Takai</label>
+                                            </div>
+                                        </div>
+                                    </details>
+                                    <details class="accordion-item">
+                                        <summary class="accordion-header">
+                                            Vilniaus m. triukšmo šaltiniai
+                                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m2 5 6 6 6-6" />
+                                            </svg>
+                                        </summary>
+                                        <div class="accordion-body">
+                                            <div class="form-field">
+                                                <input type="checkbox" id="triuksmas_gelezinkeliai" class="check" />
+                                                <label for="triuksmas_gelezinkeliai">Geležinkelių sukeltas
+                                                    triuškmas</label>
+                                            </div>
+                                            <div class="form-field">
+                                                <input type="checkbox" id="triuksmas_keliai" class="check" />
+                                                <label for="triuksmas_keliai">Kelių sukeltas triuškmas</label>
+                                            </div>
+                                            <div class="form-field">
+                                                <input type="checkbox" id="triuksmas_oro_uostu" class="check" />
+                                                <label for="triuksmas_oro_uostu">Oro uostų sukeltas triuškmas</label>
+                                            </div>
+                                            <div class="form-field">
+                                                <input type="checkbox" id="triuksmas_pramone" class="check" />
+                                                <label for="triuksmas_pramone">Pramonės sukeltas triuškmas</label>
+                                            </div>
+                                        </div>
+                                    </details>
                                 </div>
-                                <div class="form-field">
-                                    <input type="checkbox" id="mze_takai" class="check" />
-                                    <label for="mze_takai">Žaliųjų erdvių takai</label>
-                                </div>
+
                             </div>
                             <div class="row align-items-center h-25">
                                 <div class="row">
