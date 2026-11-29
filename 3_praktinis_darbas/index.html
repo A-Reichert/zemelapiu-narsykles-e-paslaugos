@@ -23,29 +23,40 @@
 
     <div id="map" class="container-fluid position-relative z-0">
 
-        <div class="row position-relative h-75 z-1">
+        <div id="banner" class="row position-relative z-1">
+            
+            <div class="col-2">
+                 <!-- Logotipas -->
+                    <a id="logo" href="https://www.vu.lt/" class="btn theme-secondary btn-subtle hover-lift">
+                        <img src="img/Vilniaus_universiteto_logotipas.svg" class="img-fluid"
+                            alt="Vilniaus universiteto logotipas">
+                    </a>
+            </div>
+
+           <div class="col-8 fs-xl fw-bold fg-emphasis-success opacity-75  mt-6 text-center">
+
+                Vilniaus miesto žaliosios erdvės
+               
+            </div>
+
+            <div class="col-2">
+                
+            </div>
+
+        </div>
+
+
+        <div id= "content" class="row position-relative z-1">
 
 
 
             <div class="col-2">
 
-                <!-- Logotipas -->
-
-                <div class="row">
-                    <a id="logo" href="https://www.vu.lt/" class="btn theme-secondary btn-subtle">
-                        <img src="img/Vilniaus_universiteto_logotipas.svg" class="img-fluid"
-                            alt="Vilniaus universiteto logotipas">
-                    </a>
-                </div>
+               
             </div>
 
 
             <div class="col-8">
-                <div id = "title" class="row fs-xl">
-                    
-                        Vilniaus miesto žaliosios erdvės
-        
-                </div>
                
             </div>
 
@@ -53,7 +64,7 @@
             <div class="col-2">
                 <div class="row">
 
-                    <button id="layers_btn" class="btn-subtle theme-secondary position-absolute top-0 end-0 p-1 w-10"
+                    <button id="layers_btn" class="btn-subtle theme-secondary position-absolute top-0 end-0 p-1 w-10 hover-lift"
                         type="button" data-bs-toggle="drawer" data-bs-target="#drawer_layers"
                         aria-controls="drawer_layers">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
@@ -154,8 +165,8 @@
                                 </div>
                                 <div class="row">
                                     <div class="col">
-                                        <button id="basemaps_btn"
-                                            class="btn-subtle theme-inverse  p-1 position-relative" type="button"
+                                        <button id="basemaps_btn_ap"
+                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift" type="button"
                                             data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
                                             aria-controls="drawer_basemap_layers">
                                             <img src="img/grey.png" class="img-fluid" alt="Pagrindo žemėlapis">
@@ -165,8 +176,8 @@
                                         </button>
                                     </div>
                                     <div class="col">
-                                        <button id="basemaps_btn"
-                                            class="btn-subtle theme-inverse  p-1 position-relative" type="button"
+                                        <button id="basemaps_btn_topo"
+                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift" type="button"
                                             data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
                                             aria-controls="drawer_basemap_layers">
                                             <img src="img/topo.png" class="img-fluid" alt="Pagrindo žemėlapis">
@@ -176,8 +187,8 @@
                                         </button>
                                     </div>
                                     <div class="col">
-                                        <button id="basemaps_btn"
-                                            class="btn-subtle theme-inverse  p-1 position-relative" type="button"
+                                        <button id="basemaps_btn_lauko"
+                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift" type="button"
                                             data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
                                             aria-controls="drawer_basemap_layers">
                                             <img src="img/outdoor.png" class="img-fluid" alt="Pagrindo žemėlapis">
@@ -192,44 +203,12 @@
                     </dialog>
                 </div>
 
-                <!-- Nebereikia jei nebedarysi keliu atskiru stalciu -->
-
-                <!-- <div class="row position-absolute bottom-0 end-0 mb-10 me-3">
-
-                    <button id = "basemaps_btn" class="btn-subtle theme-inverse  p-1 position-relative" type="button" data-bs-toggle="drawer"
-                        data-bs-target="#drawer_basemap_layers" aria-controls="drawer_basemap_layers">
-                        <img src="img/grey.png" class="img-fluid"
-                            alt="Pagrindo žemėlapis">
-                            <div id="tekstas_basemaps">
-                                Pagrindo<br>žemėlapis
-                            </div>
-                    </button>
-
-                     <dialog class="drawer drawer-end drawer-translucent" data-bs-scroll="true" data-bs-backdrop="false"
-                        id="drawer_basemap_layers" aria-labelledby="drawerScrollingLabel">
-                        <div class="drawer-header">
-                            <h5 class="drawer-title" id="drawerScrollingLabel">Sluoksnių valdymas</h5>
-                            <button type="button" class="btn-close" data-bs-dismiss="drawer"
-                                aria-label="Close"></button>
-                        </div>
-                        <div class="drawer-body">
-                            <p>Sluoksnių sąrašas</p>
-                        </div>
-                    </dialog>
-                   
-                </div> -->
 
             </div>
 
         </div>
 
-        <div class="row position-relative h-25 z-1">
-
-                <div id = "image" class="row h-100">
-                    <img src="img/mze.png" class="img-fluid opacity-50" alt="Žaliosios erdvės">
-                </div>
-
-        </div>
+        
 
     </div>
 

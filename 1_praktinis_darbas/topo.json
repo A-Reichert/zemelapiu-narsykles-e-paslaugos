@@ -1686,7 +1686,7 @@
       "source-layer": "power_l",
       "filter": ["all", ["has", "voltage"]],
       "layout": {
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "text-field": "{voltage} kV",
         "text-size": 10,
         "text-offset": [0, -0.5],
@@ -1708,7 +1708,7 @@
         "text-anchor": "top",
         "text-offset": [0, 0.6],
         "icon-image": "park",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-padding": 1,
         "visibility": "visible"
       },
@@ -1738,7 +1738,7 @@
         "text-anchor": "center",
         "text-size": 9,
         "text-allow-overlap": false,
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "icon-image": "",
         "text-padding": 30,
         "symbol-avoid-edges": false,
@@ -1770,7 +1770,7 @@
         "text-anchor": "center",
         "text-size": 9,
         "text-allow-overlap": true,
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "icon-image": "",
         "text-padding": 30,
         "symbol-avoid-edges": false,
@@ -1794,7 +1794,7 @@
       "layout": {
         "symbol-placement": "line-center",
         "text-field": "{name}",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-letter-spacing": {
           "property": "letter_spacing",
           "type": "identity"
@@ -1819,7 +1819,7 @@
       "filter": ["all"],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-size": {"property": "font_size", "type": "identity"},
         "text-letter-spacing": {
           "property": "letter_spacing",
@@ -1845,7 +1845,7 @@
       "filter": ["any", ["==", "kind", "locality"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "text-max-width": 10,
         "text-letter-spacing": 0.1,
         "text-size": 11,
@@ -1869,7 +1869,7 @@
       "filter": ["any", ["==", "kind", "hamlet"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-max-width": 10,
         "text-letter-spacing": 0.1,
         "text-size": {"stops": [[8, 8], [14, 13]]},
@@ -1893,7 +1893,7 @@
       "filter": ["any", ["==", "kind", "village"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "text-max-width": 10,
         "text-letter-spacing": 0.1,
         "text-size": {"stops": [[8, 8], [14, 13]]},
@@ -1921,7 +1921,7 @@
       ],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "text-max-width": 10,
         "text-size": {"stops": [[8, 12], [12, 13]]},
         "visibility": "visible",
@@ -1943,7 +1943,7 @@
       "filter": ["all", ["in", "kind", "suburb", "neighbourhood"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "text-max-width": 10,
         "text-letter-spacing": 0.05,
         "text-size": 15,
@@ -1965,7 +1965,7 @@
       "filter": ["all", ["in", "kind", "city"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "text-max-width": 10,
         "text-letter-spacing": 0.05,
         "text-size": 18,
@@ -1989,7 +1989,7 @@
         "text-field": "{name}",
         "symbol-placement": "line",
         "text-rotation-alignment": "auto",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-padding": 5,
         "text-allow-overlap": false,
         "text-ignore-placement": false,
@@ -2017,7 +2017,7 @@
         "text-anchor": "bottom",
         "text-size": {"stops": [[10, 8], [20, 16]]},
         "text-allow-overlap": false,
-        "text-font": ["Frutiger"],
+        "text-font": ["Noto Sans Regular"],
         "text-letter-spacing": 0.05
       },
       "paint": {
@@ -2039,7 +2039,7 @@
         "text-anchor": "bottom",
         "text-size": 12,
         "text-allow-overlap": false,
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-letter-spacing": 0.1,
         "text-max-angle": 60
       },
@@ -2059,7 +2059,7 @@
       "filter": ["all", ["==", "kind", "spring"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-size": 12,
         "text-max-width": 100,
         "text-radial-offset": 0.5,
@@ -2085,7 +2085,7 @@
         "text-size": 12,
         "text-max-width": 9,
         "text-anchor": "top",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-padding": 1
       },
       "paint": {
@@ -2104,7 +2104,7 @@
       "filter": ["all", ["in", "kind", "watermill", "worship_christian"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-size": 12,
         "text-variable-anchor": ["left", "top", "bottom", "right"],
         "text-radial-offset": 1.1,
@@ -2128,7 +2128,7 @@
       "filter": ["all", ["in", "kind", "hillfort", "manor"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Frutiger Italic"],
+        "text-font": ["Noto Sans Italic"],
         "text-size": 12,
         "text-variable-anchor": ["left", "top", "bottom", "right"],
         "text-radial-offset": 0.7,
