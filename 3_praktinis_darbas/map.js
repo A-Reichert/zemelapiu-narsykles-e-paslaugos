@@ -5,8 +5,8 @@ const map = new maplibregl.Map({
     container: 'map',
     style: '../1_praktinis_darbas/grey.json',
     hash: true,
-    center: [25.300, 54.692],
-    zoom: 9.75
+    center: [25.307, 54.711],
+    zoom: 10.09
 });
 
 // paspaudus ant žemėlapio, atsiranda popup su koordinatėmis (reiktų pakoreguoti formata)
@@ -149,3 +149,5 @@ const invazines_rusys = document.getElementById("invazines_rusys");
 invazines_rusys.onchange = togglePmtilesLayer;
 
 const invazines_rusys_pavadinimai = document.getElementById("invazines_rusys_pavadinimai");
+
+

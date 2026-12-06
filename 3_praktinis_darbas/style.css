@@ -4,6 +4,20 @@ body {
 
 }
 
+.row {
+    pointer-events: none;
+}
+
+#logo,
+button,
+.drawer,
+input,
+label,
+.accordion-item,
+#map {
+    pointer-events: auto;
+}
+
 #map {
     height: 100%;
     margin: 0;
@@ -22,27 +36,42 @@ body {
 
     height: 85%;
     width: 26.5%;
-    margin-top: 4%
+    margin-top: 4%;
 }
 
-.row {
-    pointer-events: none;
+.form-field label,
+.dialog-body{
+    font-size: 14px;
 }
 
-#logo,
-button,
-.drawer,
-input,
-label,
-.accordion-item,
-#map {
-    pointer-events: auto;
+.accordion-header, #basemaps_header, #drawerScrollingLabel, #exampleDialogLabel{
+    font-size: 16px;
+}
+
+
+#basemaps_row {
+    height:24%
+}
+
+#layers_row {
+    height:76%
+}
+
+.accordion-header {
+    height: 2.6rem;
 }
 
 #basemaps_btn_ap,
 #basemaps_btn_topo,
 #basemaps_btn_lauko {
     width: 6rem;
+    background-color: #b9bcc0a4;
+}
+
+#basemaps_btn_ap img,
+#basemaps_btn_topo img,
+#basemaps_btn_lauko img {
+    filter: brightness(0.96);
 }
 
 #layers_btn {
@@ -55,6 +84,9 @@ label,
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    text-shadow: 0px 0px 4px rgb(26, 25, 25);
 }
 
 #title {
@@ -81,3 +113,4 @@ label,
 #exampleDialog {
     width: 50%;
 }
+

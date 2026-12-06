@@ -30,14 +30,14 @@
 
             <div class="col-2">
                 <!-- Logotipas -->
-                <a id="logo" href="https://www.vu.lt/" class="btn theme-secondary btn-subtle hover-lift">
+                <a id="logo" href="https://www.vu.lt/" class="btn theme-secondary btn-subtle hover-lift shadow-xl">
                     <img src="img/Vilniaus_universiteto_logotipas.svg" class="img-fluid"
                         alt="Vilniaus universiteto logotipas">
                 </a>
+
+
                 <!-- info -->
-
-
-                <button id="info" type="button" class="btn-subtle theme-secondary hover-lift" data-bs-toggle="dialog"
+                <button id="info" type="button" class="btn-subtle theme-secondary hover-lift shadow-xl" data-bs-toggle="dialog"
                     data-bs-target="#exampleDialog">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
                         class="bi bi-info" viewBox="0 0 16 16">
@@ -46,11 +46,9 @@
                     </svg>
                 </button>
 
-
-
                 <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
                     <div class="dialog-header">
-                        <h1 class="dialog-title" id="exampleDialogLabel">Vilniaus miesto žaliųjų erdvių žemėlapis</h1>
+                        <h5 class="dialog-title" id="exampleDialogLabel">Vilniaus miesto žaliųjų erdvių žemėlapis</h5>
                         <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
                     </div>
                     <div class="dialog-body">
@@ -86,7 +84,7 @@
                                     <td>Aplinkos triukšmas</td>
                                     <td>Kelių transporto, oro uostų, pramonės ir geležinkelių triukšmo duomenys pagal
                                         dienos, vakaro ir nakties laikotarpius.</td>
-                                    <td>Nacionalinis visuomenės sveikatos centras prie SAM</td>
+                                    <td>© Nacionalinis visuomenės sveikatos centras prie SAM</td>
                                 </tr>
                                 <tr>
                                     <th scope="row">4</th>
@@ -94,6 +92,12 @@
                                     <td>Pagal plotą, artumą infrastruktūros objektams ir teritorijos paskirtį išskirtos
                                         žaliosios erdvės.</td>
                                     <td>© OpenStreetMap contributors</td>
+                                </tr>
+                                 <tr>
+                                    <th scope="row">5</th>
+                                    <td>Invazinių rūšių radavietės</td>
+                                    <td> Invazinių rūšių informacinės sistemos (INVA) duomenys – invazinių augalų ir gyvūnų rūšių radavietės.</td>
+                                    <td>© Valstybinė saugomų teritorijų tarnyba</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -157,7 +161,7 @@
                                 aria-label="Close"></button>
                         </div>
                         <div class="drawer-body">
-                            <div class="row h-75">
+                            <div id="layers_row" class="row">
 
 
                                 <div class="accordion accordion-gap">
@@ -241,9 +245,9 @@
                                 </div>
 
                             </div>
-                            <div class="row align-items-center h-25">
-                                <div class="row">
-                                    <h6>Pagrindo žemėlapiai</h6>
+                            <div id="basemaps_row" class="row align-items-center">
+                                <div id="basemaps_header" class="row">
+                                    <h5>Pagrindo žemėlapiai</h5>
                                 </div>
                                 <div class="row">
                                     <div class="col">
