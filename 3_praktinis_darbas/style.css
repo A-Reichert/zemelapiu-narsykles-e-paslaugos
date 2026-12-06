@@ -10,7 +10,7 @@ body {
     padding: 0;
 }
 
-#logo {
+#logo, #info {
     position: relative;
     margin: 2px 10px;
 
@@ -21,6 +21,7 @@ body {
 #drawer_layers {
 
     height: 85%;
+    width: 26.5%;
     margin-top: 4%
 }
 
@@ -33,7 +34,8 @@ button,
 .drawer,
 input,
 label,
-.accordion-item {
+.accordion-item,
+#map {
     pointer-events: auto;
 }
 
@@ -74,4 +76,8 @@ label,
 
 #content {
     height: 92%;
+}
+
+#exampleDialog {
+    width: 50%;
 }

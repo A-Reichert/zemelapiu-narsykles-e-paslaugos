@@ -15,7 +15,10 @@
 
     <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@^6.18.0/dist/maplibre-gl.css" />
     <link rel="stylesheet" href="style.css" />
+
     <script type="module" src="map.js"></script>
+
+    <script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js"></script>
 
 </head>
 
@@ -24,47 +27,118 @@
     <div id="map" class="container-fluid position-relative z-0">
 
         <div id="banner" class="row position-relative z-1">
-            
+
             <div class="col-2">
-                 <!-- Logotipas -->
-                    <a id="logo" href="https://www.vu.lt/" class="btn theme-secondary btn-subtle hover-lift">
-                        <img src="img/Vilniaus_universiteto_logotipas.svg" class="img-fluid"
-                            alt="Vilniaus universiteto logotipas">
-                    </a>
+                <!-- Logotipas -->
+                <a id="logo" href="https://www.vu.lt/" class="btn theme-secondary btn-subtle hover-lift">
+                    <img src="img/Vilniaus_universiteto_logotipas.svg" class="img-fluid"
+                        alt="Vilniaus universiteto logotipas">
+                </a>
+                <!-- info -->
+
+
+                <button id="info" type="button" class="btn-subtle theme-secondary hover-lift" data-bs-toggle="dialog"
+                    data-bs-target="#exampleDialog">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                        class="bi bi-info" viewBox="0 0 16 16">
+                        <path
+                            d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
+                    </svg>
+                </button>
+
+
+
+                <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
+                    <div class="dialog-header">
+                        <h1 class="dialog-title" id="exampleDialogLabel">Vilniaus miesto žaliųjų erdvių žemėlapis</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+                    </div>
+                    <div class="dialog-body">
+                        <p>Žemėlapyje vaizduojama Vilniaus miesto savivaldybės žaliųjų erdvių infrastruktūra, apimanti
+                            socialinius objektus, patogumus ir takų tinklą. Taip pat pateikiami aplinkos triukšmo
+                            duomenys, leidžiantys įvertinti akustinę aplinką ir jos sąsajas su žaliųjų erdvių naudojimo
+                            sąlygomis. Žemėlapis suteikia galimybę apžvelgti žaliųjų erdvių infrastruktūros
+                            pasiskirstymą ir aplinkos sąlygas Vilniaus mieste.</p>
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th scope="col"></th>
+                                    <th scope="col">Sluoksnis</th>
+                                    <th scope="col">Aprašymas</th>
+                                    <th scope="col">Duomenų savininkas</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">1</th>
+                                    <td>Patogumai ir socialinė infrastruktūra</td>
+                                    <td>Kepsninės, suoliukai, geriamojo vandens fontanai, pavėsinės ir tualetai.</td>
+                                    <td>© OpenStreetMap contributors</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">2</th>
+                                    <td>Žaliųjų erdvių takai</td>
+                                    <td>Jojimo, pėsčiųjų, natūraliai ištrypti takai ir laiptai.</td>
+                                    <td>© OpenStreetMap contributors</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">3</th>
+                                    <td>Aplinkos triukšmas</td>
+                                    <td>Kelių transporto, oro uostų, pramonės ir geležinkelių triukšmo duomenys pagal
+                                        dienos, vakaro ir nakties laikotarpius.</td>
+                                    <td>Nacionalinis visuomenės sveikatos centras prie SAM</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">4</th>
+                                    <td>Žaliosios erdvės</td>
+                                    <td>Pagal plotą, artumą infrastruktūros objektams ir teritorijos paskirtį išskirtos
+                                        žaliosios erdvės.</td>
+                                    <td>© OpenStreetMap contributors</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="dialog-footer">
+                        <button type="button" class="btn-subtle theme-secondary"
+                            data-bs-dismiss="dialog">Uždaryti</button>
+                    </div>
+                </dialog>
+
             </div>
 
-           <div class="col-8 fs-xl fw-bold fg-emphasis-success opacity-75  mt-6 text-center">
+            <div class="col-8 fs-xl fw-bold fg-secondary  mt-6 text-center">
 
                 Vilniaus miesto žaliosios erdvės
-               
+
             </div>
 
             <div class="col-2">
-                
+
             </div>
 
         </div>
 
 
-        <div id= "content" class="row position-relative z-1">
+        <div id="content" class="row position-relative z-1">
 
 
 
             <div class="col-2">
 
-               
+
             </div>
 
 
             <div class="col-8">
-               
+
             </div>
 
 
             <div class="col-2">
                 <div class="row">
 
-                    <button id="layers_btn" class="btn-subtle theme-secondary position-absolute top-0 end-0 p-1 w-10 hover-lift"
+                    <button id="layers_btn"
+                        class="btn-subtle theme-secondary position-absolute top-0 end-0 p-1 w-10 hover-lift shadow-xl"
                         type="button" data-bs-toggle="drawer" data-bs-target="#drawer_layers"
                         aria-controls="drawer_layers">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
@@ -86,13 +160,10 @@
                             <div class="row h-75">
 
 
-
-
-
                                 <div class="accordion accordion-gap">
                                     <details class="accordion-item">
                                         <summary class="accordion-header">
-                                            Vilniaus m. žaliosios erdvės
+                                            Žaliosios erdvės ir invazinių rūšių radavietės
                                             <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg"
                                                 viewBox="0 0 16 16" fill="none" stroke="currentColor"
                                                 stroke-linecap="round" stroke-linejoin="round">
@@ -101,8 +172,13 @@
                                         </summary>
                                         <div class="accordion-body">
                                             <div class="form-field">
-                                                <input type="checkbox" id="mze" class="check" />
-                                                <label for="mze_takai">Vilniaus m. žaliosios erdvės</label>
+                                                <input type="checkbox" id="mze" class="check"
+                                                    value="http://localhost/qgisserver/mze?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=mze&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <label for="mze">Vilniaus m. žaliosios erdvės</label>
+                                            </div>
+                                             <div class="form-field">
+                                                <input type="checkbox" id="invazines_rusys" class="check"/>
+                                                <label for="invazines_rusys">Invazinių rūšių radavietės (PMtiles)</label>
                                             </div>
                                         </div>
                                     </details>
@@ -117,13 +193,15 @@
                                         </summary>
                                         <div class="accordion-body">
                                             <div class="form-field">
-                                                <input type="checkbox" id="mze_infrastruktura" class="check" />
-                                                <label for="mze_infrastruktura">Patogumai ir socialinė
+                                                <input type="checkbox" id="infrastruktura" class="check" 
+                                                value="http://localhost/qgisserver/infrastruktura?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=infrastruktura&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <label for="infrastruktura">Patogumai ir socialinė
                                                     infrastruktūra</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="mze_takai" class="check" />
-                                                <label for="mze_takai">Takai</label>
+                                                <input type="checkbox" id="keliai_takai" class="check" 
+                                                 value="http://localhost/qgisserver/keliai_takai?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=takai&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <label for="keliai_takai">Takai</label>
                                             </div>
                                         </div>
                                     </details>
@@ -138,21 +216,25 @@
                                         </summary>
                                         <div class="accordion-body">
                                             <div class="form-field">
-                                                <input type="checkbox" id="triuksmas_gelezinkeliai" class="check" />
-                                                <label for="triuksmas_gelezinkeliai">Geležinkelių sukeltas
+                                                <input type="checkbox" id="gelezinkeliai_triuksmas" class="check" 
+                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=gelzinkeliai_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <label for="gelezinkeliai_triuksmas">Geležinkelių sukeltas
                                                     triuškmas</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="triuksmas_keliai" class="check" />
-                                                <label for="triuksmas_keliai">Kelių sukeltas triuškmas</label>
+                                                <input type="checkbox" id="keliai_triuksmas" class="check" 
+                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=keliai_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <label for="keliai_triuksmas">Kelių sukeltas triuškmas</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="triuksmas_oro_uostu" class="check" />
-                                                <label for="triuksmas_oro_uostu">Oro uostų sukeltas triuškmas</label>
+                                                <input type="checkbox" id="oro_uostas_triuksmas" class="check" 
+                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=oro_uostas_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <label for="oro_uostas_triuksmas">Oro uostų sukeltas triuškmas</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="triuksmas_pramone" class="check" />
-                                                <label for="triuksmas_pramone">Pramonės sukeltas triuškmas</label>
+                                                <input type="checkbox" id="pramone_triuksmas" class="check" 
+                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=pramone_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <label for="pramone_triuksmas">Pramonės sukeltas triuškmas</label>
                                             </div>
                                         </div>
                                     </details>
@@ -166,9 +248,11 @@
                                 <div class="row">
                                     <div class="col">
                                         <button id="basemaps_btn_ap"
-                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift" type="button"
-                                            data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
-                                            aria-controls="drawer_basemap_layers">
+                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift"
+                                            type="button" data-bs-toggle="drawer"
+                                            data-bs-target="#drawer_basemap_layers"
+                                            aria-controls="drawer_basemap_layers"
+                                            value="grey">
                                             <img src="img/grey.png" class="img-fluid" alt="Pagrindo žemėlapis">
                                             <div id="tekstas_basemaps">
                                                 Apžvalginis
@@ -177,9 +261,11 @@
                                     </div>
                                     <div class="col">
                                         <button id="basemaps_btn_topo"
-                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift" type="button"
-                                            data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
-                                            aria-controls="drawer_basemap_layers">
+                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift"
+                                            type="button" data-bs-toggle="drawer"
+                                            data-bs-target="#drawer_basemap_layers"
+                                            aria-controls="drawer_basemap_layers"
+                                            value="topo">
                                             <img src="img/topo.png" class="img-fluid" alt="Pagrindo žemėlapis">
                                             <div id="tekstas_basemaps">
                                                 Topografinis
@@ -188,9 +274,11 @@
                                     </div>
                                     <div class="col">
                                         <button id="basemaps_btn_lauko"
-                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift" type="button"
-                                            data-bs-toggle="drawer" data-bs-target="#drawer_basemap_layers"
-                                            aria-controls="drawer_basemap_layers">
+                                            class="btn-subtle theme-inverse  p-1 position-relative hover-lift"
+                                            type="button" data-bs-toggle="drawer"
+                                            data-bs-target="#drawer_basemap_layers"
+                                            aria-controls="drawer_basemap_layers"
+                                            value="outdoor">
                                             <img src="img/outdoor.png" class="img-fluid" alt="Pagrindo žemėlapis">
                                             <div id="tekstas_basemaps">
                                                 Lauko<br>sąlygų
@@ -208,7 +296,7 @@
 
         </div>
 
-        
+
 
     </div>
 
