@@ -114,3 +114,8 @@ label,
     width: 50%;
 }
 
+/* pakeiciama mataivmo valdiklio padetis */
+
+.maplibregl-ctrl-top-left {
+    top: 10%;
+}
