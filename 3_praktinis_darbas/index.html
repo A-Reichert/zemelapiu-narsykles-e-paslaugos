@@ -39,8 +39,8 @@
 
 
                 <!-- info -->
-                <button id="info" type="button" class="btn-subtle theme-secondary hover-lift shadow-xl" data-bs-toggle="dialog"
-                    data-bs-target="#exampleDialog">
+                <button id="info" type="button" class="btn-subtle theme-secondary hover-lift shadow-xl"
+                    data-bs-toggle="dialog" data-bs-target="#exampleDialog">
                     Apie
                     <!-- <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
                         class="bi bi-info" viewBox="0 0 16 16">
@@ -96,10 +96,11 @@
                                         žaliosios erdvės.</td>
                                     <td>© OpenStreetMap contributors</td>
                                 </tr>
-                                 <tr>
+                                <tr>
                                     <th scope="row">5</th>
                                     <td>Invazinių rūšių radavietės</td>
-                                    <td> Invazinių rūšių informacinės sistemos (INVA) duomenys – invazinių augalų ir gyvūnų rūšių radavietės.</td>
+                                    <td> Invazinių rūšių informacinės sistemos (INVA) duomenys – invazinių augalų ir
+                                        gyvūnų rūšių radavietės.</td>
                                     <td>© Valstybinė saugomų teritorijų tarnyba</td>
                                 </tr>
                             </tbody>
@@ -130,7 +131,18 @@
 
 
             <div class="col-2">
-
+                <div>
+                    <button id="identify_btn"
+                        class="btn-subtle theme-secondary position-absolute hover-lift shadow-xl"
+                        type="button">
+                         <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                        class="bi bi-info" viewBox="0 0 16 16">
+                        <path
+                            d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
+                    </svg>
+                        
+                    </button>
+                </div>
             </div>
 
             <div class="col-8">
@@ -180,9 +192,10 @@
                                                     value="http://localhost/qgisserver/mze?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=mze&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
                                                 <label for="mze">Vilniaus m. žaliosios erdvės</label>
                                             </div>
-                                             <div class="form-field">
-                                                <input type="checkbox" id="invazines_rusys" class="check"/>
-                                                <label for="invazines_rusys">Invazinių rūšių radavietės (PMtiles)</label>
+                                            <div class="form-field">
+                                                <input type="checkbox" id="invazines_rusys" class="check" />
+                                                <label for="invazines_rusys">Invazinių rūšių radavietės
+                                                    (PMtiles)</label>
                                             </div>
                                         </div>
                                     </details>
@@ -197,14 +210,14 @@
                                         </summary>
                                         <div class="accordion-body">
                                             <div class="form-field">
-                                                <input type="checkbox" id="infrastruktura" class="check" 
-                                                value="http://localhost/qgisserver/infrastruktura?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=infrastruktura&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <input type="checkbox" id="infrastruktura" class="check"
+                                                    value="http://localhost/qgisserver/infrastruktura?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=infrastruktura&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
                                                 <label for="infrastruktura">Patogumai ir socialinė
                                                     infrastruktūra</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="keliai_takai" class="check" 
-                                                 value="http://localhost/qgisserver/keliai_takai?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=takai&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <input type="checkbox" id="keliai_takai" class="check"
+                                                    value="http://localhost/qgisserver/keliai_takai?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=takai&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
                                                 <label for="keliai_takai">Takai</label>
                                             </div>
                                         </div>
@@ -220,24 +233,24 @@
                                         </summary>
                                         <div class="accordion-body">
                                             <div class="form-field">
-                                                <input type="checkbox" id="gelezinkeliai_triuksmas" class="check" 
-                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=gelzinkeliai_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <input type="checkbox" id="gelezinkeliai_triuksmas" class="check"
+                                                    value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=gelzinkeliai_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
                                                 <label for="gelezinkeliai_triuksmas">Geležinkelių sukeltas
                                                     triuškmas</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="keliai_triuksmas" class="check" 
-                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=keliai_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <input type="checkbox" id="keliai_triuksmas" class="check"
+                                                    value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=keliai_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
                                                 <label for="keliai_triuksmas">Kelių sukeltas triuškmas</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="oro_uostas_triuksmas" class="check" 
-                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=oro_uostas_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <input type="checkbox" id="oro_uostas_triuksmas" class="check"
+                                                    value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=oro_uostas_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
                                                 <label for="oro_uostas_triuksmas">Oro uostų sukeltas triuškmas</label>
                                             </div>
                                             <div class="form-field">
-                                                <input type="checkbox" id="pramone_triuksmas" class="check" 
-                                                 value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=pramone_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
+                                                <input type="checkbox" id="pramone_triuksmas" class="check"
+                                                    value="http://localhost/qgisserver/triuksmas?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=pramone_triuksmas&STYLES=&FORMAT=image/png&TRANSPARENT=true&CRS=EPSG:3857&bbox={bbox-epsg-3857}&WIDTH=256&HEIGHT=256" />
                                                 <label for="pramone_triuksmas">Pramonės sukeltas triuškmas</label>
                                             </div>
                                         </div>
@@ -255,8 +268,7 @@
                                             class="btn-subtle theme-inverse  p-1 position-relative hover-lift"
                                             type="button" data-bs-toggle="drawer"
                                             data-bs-target="#drawer_basemap_layers"
-                                            aria-controls="drawer_basemap_layers"
-                                            value="grey">
+                                            aria-controls="drawer_basemap_layers" value="grey">
                                             <img src="img/grey.png" class="img-fluid" alt="Pagrindo žemėlapis">
                                             <div id="tekstas_basemaps">
                                                 Apžvalginis
@@ -268,8 +280,7 @@
                                             class="btn-subtle theme-inverse  p-1 position-relative hover-lift"
                                             type="button" data-bs-toggle="drawer"
                                             data-bs-target="#drawer_basemap_layers"
-                                            aria-controls="drawer_basemap_layers"
-                                            value="topo">
+                                            aria-controls="drawer_basemap_layers" value="topo">
                                             <img src="img/topo.png" class="img-fluid" alt="Pagrindo žemėlapis">
                                             <div id="tekstas_basemaps">
                                                 Topografinis
@@ -281,8 +292,7 @@
                                             class="btn-subtle theme-inverse  p-1 position-relative hover-lift"
                                             type="button" data-bs-toggle="drawer"
                                             data-bs-target="#drawer_basemap_layers"
-                                            aria-controls="drawer_basemap_layers"
-                                            value="outdoor">
+                                            aria-controls="drawer_basemap_layers" value="outdoor">
                                             <img src="img/outdoor.png" class="img-fluid" alt="Pagrindo žemėlapis">
                                             <div id="tekstas_basemaps">
                                                 Lauko<br>sąlygų

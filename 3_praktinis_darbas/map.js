@@ -247,7 +247,7 @@ const invazines_rusys_pattern = document.getElementById("invazines_rusys_pattern
   Objektų identifikavimo funkcionalumas
 */
 
-// Įvykio užregistravimas
+/* // Įvykio užregistravimas
 
 map.on("click", async (e) => {
   const wmsResults = await identifyWms(e.point);
@@ -259,7 +259,42 @@ map.on("click", async (e) => {
     .setHTML(createPopupHtml(results))
     .setMaxWidth("400px")
     .addTo(map);
-});
+}); */
+
+
+
+// Objektų identifikavimo mygtukas
+
+const identifyBtn = document.getElementById("identify_btn");
+
+// Mygtuko paspaudimo funkcija
+identifyBtn.onclick = function () {
+
+  // Patikrinama, ar mygtukas aktyvus
+  if (identifyBtn.classList.contains("active")) {
+    map.off("click", identifyMap);
+    identifyBtn.classList.remove("active");
+  } else {
+    map.on("click", identifyMap);
+    identifyBtn.classList.add("active");
+  }
+
+};
+
+// Objektų identifikavimas paspaudus žemėlapį
+async function identifyMap(e) {
+  const wmsResults = await identifyWms(e.point);
+  const pmtilesResults = identifyPmtiles(e.point);
+  const results = pmtilesResults.concat(wmsResults);
+
+  new maplibregl.Popup()
+    .setLngLat(e.lngLat)
+    .setHTML(createPopupHtml(results))
+    .setMaxWidth("400px")
+    .addTo(map);
+}
+
+
 
 function createPopupHtml(results) {
   if (results.length === 0) {
