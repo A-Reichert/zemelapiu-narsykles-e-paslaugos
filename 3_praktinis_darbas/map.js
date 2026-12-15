@@ -3,7 +3,7 @@ import * as maplibregl from 'https://unpkg.com/maplibre-gl@^6.18.0/dist/maplibre
 
 const map = new maplibregl.Map({
   container: 'map',
-  style: '../1_praktinis_darbas/grey.json',
+  style: '../1_praktinis_darbas/topo.json',
   hash: true,
   center: [25.307, 54.711],
   zoom: 10.09
@@ -19,7 +19,7 @@ const map = new maplibregl.Map({
 }); */
 
 //vietoj demonstruoto .setText naudojamas .setHTML
-
+/* 
 map.on("click", (e) => {
     const { lng, lat } = e.lngLat;
 
@@ -31,7 +31,7 @@ map.on("click", (e) => {
             Ilguma: ${lng.toFixed(5)}°
         `)
         .addTo(map);
-});
+}); */
 
 //pridedamas navigation control zoom (css dokumente pakeiciama jo padetis)
 
@@ -243,3 +243,112 @@ const invazines_rusys_pavadinimai = document.getElementById("invazines_rusys_pav
 const invazines_rusys_pattern = document.getElementById("invazines_rusys_pattern");
 
 
+/*
+  Objektų identifikavimo funkcionalumas
+*/
+
+// Įvykio užregistravimas
+
+map.on("click", async (e) => {
+  const wmsResults = await identifyWms(e.point);
+  const pmtilesResults = identifyPmtiles(e.point);
+  const results = pmtilesResults.concat(wmsResults);
+
+  new maplibregl.Popup()
+    .setLngLat(e.lngLat)
+    .setHTML(createPopupHtml(results))
+    .setMaxWidth("400px")
+    .addTo(map);
+});
+
+function createPopupHtml(results) {
+  if (results.length === 0) {
+    return `<p class="mb-0">Nėra objektų</p>`;
+  }
+  let html = `<div class="popup-content overflow-y-auto">`;
+  for (const result of results) {
+    html += `<h3 class="text-sm fw-semibold mt-2 mb-1">${result.layerName}</h3>`;
+    html += `<table class="table table-sm table-striped text-xs">`;
+    for (const name in result.properties) {
+      const value = result.properties[name];
+      if (value === null) {
+        continue;
+      }
+      html += `<tr><th>${name}</th><td>${value}</td></tr>`;
+    }
+    html += `</table>`;
+  }
+  html += `</div>`;
+  return html;
+}
+
+// WMS identifikavimas
+
+function getFeatureInfoUrl(wmsUrl, point) {
+  // Mažas 11x11 pikselių kvadratas aplink paspaustą tašką
+  const southWest = map.unproject([point.x - 10, point.y + 10]);
+  const northEast = map.unproject([point.x + 10, point.y - 10]);
+
+  const url = new URL(wmsUrl);
+  url.searchParams.set("REQUEST", "GetFeatureInfo");
+  url.searchParams.set("QUERY_LAYERS", url.searchParams.get("LAYERS"));
+  url.searchParams.set("INFO_FORMAT", "application/json");
+  url.searchParams.set("FEATURE_COUNT", "10");
+  url.searchParams.set("CRS", "EPSG:4326");
+  url.searchParams.set(
+    "bbox",
+    `${southWest.lat},${southWest.lng},${northEast.lat},${northEast.lng}`,
+  );
+  url.searchParams.set("WIDTH", "11");
+  url.searchParams.set("HEIGHT", "11");
+  url.searchParams.set("I", "5");
+  url.searchParams.set("J", "5");
+  return url;
+}
+
+
+
+const wmsLayers = [mze, infrastruktura, keliai_takai, gelezinkeliai_triuksmas, keliai_triuksmas, oro_uostas_triuksmas, pramone_triuksmas];
+
+async function identifyWms(point) {
+  const results = [];
+  for (const checkbox of wmsLayers) {
+    // Praleidžiame sluoksnius, kurių nėra žemėlapyje
+    if (!map.getLayer(checkbox.value)) {
+      continue;
+    }
+    try {
+      const response = await fetch(getFeatureInfoUrl(checkbox.value, point));
+      const data = await response.json();
+      for (const feature of data.features) {
+        results.push({
+          layerName: checkbox.labels[0].textContent,
+          properties: feature.properties,
+        });
+      }
+    } catch (error) {
+      console.error(`Nepavyko identifikuoti sluoksnio ${checkbox.id}`, error);
+    }
+  }
+
+  return results;
+}
+
+// PMTiles identifikavimas
+
+function identifyPmtiles(point) {
+  const results = [];
+  if (!map.getLayer("invazines_rusys")) {
+    return results;
+  }
+  const features = map.queryRenderedFeatures(point, {
+    layers: ["invazines_rusys"],
+  });
+  for (const feature of features) {
+    results.push({
+      layerName: invazines_rusys.labels[0].textContent,
+      properties: feature.properties,
+    });
+  }
+  return results;
+}

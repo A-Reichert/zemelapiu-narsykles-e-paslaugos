@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis projectname="" saveDateTime="2026-11-07T19:15:40" saveUser="reike" saveUserFull="Augustas Reikertas" version="4.2.1-Belém do Pará">
+<qgis projectname="" saveDateTime="2026-12-15T20:20:25" saveUser="reike" saveUserFull="Augustas Reikertas" version="4.2.1-Belém do Pará">
   <homePath path=""/>
   <title></title>
   <transaction mode="Disabled"/>
@@ -35,22 +35,22 @@
     <customproperties>
       <Option/>
     </customproperties>
-    <layer-tree-layer checked="Qt::Checked" expanded="1" id="gelezinkeliai_triuksmas_7e57472f_cf01_463b_8a1d_82d51d8b6e13" legend_exp="" legend_split_behavior="0" name="Geležinkelių sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;gelezinkeliai_triuksmas&quot; (geom)">
+    <layer-tree-layer checked="Qt::Checked" expanded="0" id="gelezinkeliai_triuksmas_7e57472f_cf01_463b_8a1d_82d51d8b6e13" legend_exp="" legend_split_behavior="0" name="Geležinkelių sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;gelezinkeliai_triuksmas&quot; (geom)">
       <customproperties>
         <Option/>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" expanded="1" id="keliai_triuksmas_bc76133f_95a6_472e_ad1a_e36059997645" legend_exp="" legend_split_behavior="0" name="Kelių sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;keliai_triuksmas&quot; (geom)">
+    <layer-tree-layer checked="Qt::Checked" expanded="0" id="keliai_triuksmas_bc76133f_95a6_472e_ad1a_e36059997645" legend_exp="" legend_split_behavior="0" name="Kelių sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;keliai_triuksmas&quot; (geom)">
       <customproperties>
         <Option/>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" expanded="1" id="oro_uostas_triuksmas_d29efd61_bbdd_4c9b_b5aa_cfcc74e21a2e" legend_exp="" legend_split_behavior="0" name="Oro uosto sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;oro_uostas_triuksmas&quot; (geom)">
+    <layer-tree-layer checked="Qt::Checked" expanded="0" id="oro_uostas_triuksmas_d29efd61_bbdd_4c9b_b5aa_cfcc74e21a2e" legend_exp="" legend_split_behavior="0" name="Oro uosto sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;oro_uostas_triuksmas&quot; (geom)">
       <customproperties>
         <Option/>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" expanded="1" id="pramone_triuksmas_f1e21f8d_80f6_405b_96a1_a9e5b0a821a3" legend_exp="" legend_split_behavior="0" name="Pramonės sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;pramone_triuksmas&quot; (geom)">
+    <layer-tree-layer checked="Qt::Checked" expanded="0" id="pramone_triuksmas_f1e21f8d_80f6_405b_96a1_a9e5b0a821a3" legend_exp="" legend_split_behavior="0" name="Pramonės sukeltas triukšmas" patch_size="-1,-1" providerKey="postgres" source="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;pramone_triuksmas&quot; (geom)">
       <customproperties>
         <Option/>
       </customproperties>
@@ -75,10 +75,10 @@
   <mapcanvas annotationsVisible="1" name="theMapCanvas">
     <units>meters</units>
     <extent>
-      <xmin>2809451.55404148530215025</xmin>
-      <ymin>7279214.19665466621518135</ymin>
-      <xmax>2811010.57430563401430845</xmax>
-      <ymax>7281527.9844806082546711</ymax>
+      <xmin>2808320.08283202536404133</xmin>
+      <ymin>7279151.84666978288441896</ymin>
+      <xmax>2809879.10309617407619953</xmax>
+      <ymax>7281465.63449572492390871</ymax>
     </extent>
     <rotation>0</rotation>
     <destinationsrs>
@@ -99,23 +99,23 @@
   </mapcanvas>
   <projectModels/>
   <legend updateDrawingOrder="true">
-    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Geležinkelių sukeltas triukšmas" open="true" showFeatureCount="0">
-      <filegroup hidden="false" open="true">
+    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Geležinkelių sukeltas triukšmas" open="false" showFeatureCount="0">
+      <filegroup hidden="false" open="false">
         <legendlayerfile isInOverview="0" layerid="gelezinkeliai_triuksmas_7e57472f_cf01_463b_8a1d_82d51d8b6e13" visible="1"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Kelių sukeltas triukšmas" open="true" showFeatureCount="0">
-      <filegroup hidden="false" open="true">
+    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Kelių sukeltas triukšmas" open="false" showFeatureCount="0">
+      <filegroup hidden="false" open="false">
         <legendlayerfile isInOverview="0" layerid="keliai_triuksmas_bc76133f_95a6_472e_ad1a_e36059997645" visible="1"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Oro uosto sukeltas triukšmas" open="true" showFeatureCount="0">
-      <filegroup hidden="false" open="true">
+    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Oro uosto sukeltas triukšmas" open="false" showFeatureCount="0">
+      <filegroup hidden="false" open="false">
         <legendlayerfile isInOverview="0" layerid="oro_uostas_triuksmas_d29efd61_bbdd_4c9b_b5aa_cfcc74e21a2e" visible="1"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Pramonės sukeltas triukšmas" open="true" showFeatureCount="0">
-      <filegroup hidden="false" open="true">
+    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Pramonės sukeltas triukšmas" open="false" showFeatureCount="0">
+      <filegroup hidden="false" open="false">
         <legendlayerfile isInOverview="0" layerid="pramone_triuksmas_f1e21f8d_80f6_405b_96a1_a9e5b0a821a3" visible="1"/>
       </filegroup>
     </legendlayer>
@@ -669,10 +669,14 @@
         <Option type="Map">
           <Option name="dualview/previewExpressions" type="List">
             <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value=""/>
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="invalid"/>
           </Option>
           <Option name="embeddedWidgets/count" type="int" value="0"/>
-          <Option name="variableNames" type="invalid"/>
-          <Option name="variableValues" type="invalid"/>
+          <Option name="variableNames"/>
+          <Option name="variableValues"/>
         </Option>
       </customproperties>
       <blendMode>0</blendMode>
@@ -684,7 +688,7 @@
           <Option name="QgsGeometryGapCheck" type="Map">
             <Option name="allowedGapsBuffer" type="double" value="0"/>
             <Option name="allowedGapsEnabled" type="bool" value="false"/>
-            <Option name="allowedGapsLayer" type="invalid"/>
+            <Option name="allowedGapsLayer" type="QString" value=""/>
           </Option>
         </checkConfiguration>
       </geometryOptions>
@@ -767,6 +771,16 @@
             </config>
           </editWidget>
         </field>
+        <field configurationFlags="0" name="plotas">
+          <editWidget type="TextEdit">
+            <config>
+              <Option type="Map">
+                <Option name="IsMultiline" type="bool" value="false"/>
+                <Option name="UseHtml" type="bool" value="false"/>
+              </Option>
+            </config>
+          </editWidget>
+        </field>
       </fieldConfiguration>
       <aliases>
         <alias field="id" index="0" name="ID"/>
@@ -776,6 +790,7 @@
         <alias field="source" index="4" name=""/>
         <alias field="location_Length" index="5" name=""/>
         <alias field="location_Area" index="6" name="Teritorijos plotas (kv. m)"/>
+        <alias field="plotas" index="7" name="Teritorijos plotas (kv. m)"/>
       </aliases>
       <defaults>
         <default applyOnUpdate="0" expression="" field="id"/>
@@ -785,6 +800,7 @@
         <default applyOnUpdate="0" expression="" field="source"/>
         <default applyOnUpdate="0" expression="" field="location_Length"/>
         <default applyOnUpdate="0" expression="" field="location_Area"/>
+        <default applyOnUpdate="0" expression="" field="plotas"/>
       </defaults>
       <constraints>
         <constraint constraints="3" exp_strength="0" field="id" notnull_strength="1" unique_strength="1"/>
@@ -794,6 +810,7 @@
         <constraint constraints="0" exp_strength="0" field="source" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Length" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Area" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="plotas" notnull_strength="0" unique_strength="0"/>
       </constraints>
       <constraintExpressions>
         <constraint desc="" exp="" field="id"/>
@@ -803,6 +820,7 @@
         <constraint desc="" exp="" field="source"/>
         <constraint desc="" exp="" field="location_Length"/>
         <constraint desc="" exp="" field="location_Area"/>
+        <constraint desc="" exp="" field="plotas"/>
       </constraintExpressions>
       <expressionfields/>
       <attributeactions>
@@ -816,7 +834,8 @@
           <column hidden="0" name="category" type="field" width="-1"/>
           <column hidden="0" name="source" type="field" width="189"/>
           <column hidden="0" name="location_Length" type="field" width="-1"/>
-          <column hidden="0" name="location_Area" type="field" width="-1"/>
+          <column hidden="0" name="location_Area" type="field" width="161"/>
+          <column hidden="0" name="plotas" type="field" width="-1"/>
           <column hidden="1" type="actions" width="-1"/>
         </columns>
       </attributetableconfig>
@@ -872,7 +891,7 @@ def my_form_open(dialog, layer, feature):
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
         </attributeEditorField>
-        <attributeEditorField horizontalStretch="0" index="6" name="location_Area" showLabel="1" verticalStretch="0">
+        <attributeEditorField horizontalStretch="0" index="7" name="plotas" showLabel="1" verticalStretch="0">
           <labelStyle labelColor="" overrideLabelColor="0" overrideLabelFont="0">
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
@@ -885,6 +904,8 @@ def my_form_open(dialog, layer, feature):
         <field editable="1" name="location_Length"/>
         <field editable="1" name="measureTime_beginPosition"/>
         <field editable="1" name="measureTime_endPosition"/>
+        <field editable="1" name="plotas"/>
+        <field editable="0" name="plotas_kvm"/>
         <field editable="1" name="source"/>
       </editable>
       <labelOnTop>
@@ -894,6 +915,8 @@ def my_form_open(dialog, layer, feature):
         <field labelOnTop="0" name="location_Length"/>
         <field labelOnTop="0" name="measureTime_beginPosition"/>
         <field labelOnTop="0" name="measureTime_endPosition"/>
+        <field labelOnTop="0" name="plotas"/>
+        <field labelOnTop="0" name="plotas_kvm"/>
         <field labelOnTop="0" name="source"/>
       </labelOnTop>
       <reuseLastValuePolicy>
@@ -903,6 +926,8 @@ def my_form_open(dialog, layer, feature):
         <field name="location_Length" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_beginPosition" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_endPosition" reuseLastValuePolicy="NotAllowed"/>
+        <field name="plotas" reuseLastValuePolicy="NotAllowed"/>
+        <field name="plotas_kvm" reuseLastValuePolicy="NotAllowed"/>
         <field name="source" reuseLastValuePolicy="NotAllowed"/>
       </reuseLastValuePolicy>
       <dataDefinedFieldProperties/>
@@ -1398,9 +1423,16 @@ def my_form_open(dialog, layer, feature):
       </selection>
       <customproperties>
         <Option type="Map">
+          <Option name="dualview/previewExpressions" type="List">
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value=""/>
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="invalid"/>
+          </Option>
           <Option name="embeddedWidgets/count" type="int" value="0"/>
-          <Option name="variableNames" type="invalid"/>
-          <Option name="variableValues" type="invalid"/>
+          <Option name="variableNames"/>
+          <Option name="variableValues"/>
         </Option>
       </customproperties>
       <blendMode>0</blendMode>
@@ -1412,7 +1444,7 @@ def my_form_open(dialog, layer, feature):
           <Option name="QgsGeometryGapCheck" type="Map">
             <Option name="allowedGapsBuffer" type="double" value="0"/>
             <Option name="allowedGapsEnabled" type="bool" value="false"/>
-            <Option name="allowedGapsLayer" type="invalid"/>
+            <Option name="allowedGapsLayer" type="QString" value=""/>
           </Option>
         </checkConfiguration>
       </geometryOptions>
@@ -1495,6 +1527,16 @@ def my_form_open(dialog, layer, feature):
             </config>
           </editWidget>
         </field>
+        <field configurationFlags="0" name="plotas">
+          <editWidget type="TextEdit">
+            <config>
+              <Option type="Map">
+                <Option name="IsMultiline" type="bool" value="false"/>
+                <Option name="UseHtml" type="bool" value="false"/>
+              </Option>
+            </config>
+          </editWidget>
+        </field>
       </fieldConfiguration>
       <aliases>
         <alias field="id" index="0" name="ID"/>
@@ -1504,6 +1546,7 @@ def my_form_open(dialog, layer, feature):
         <alias field="source" index="4" name=""/>
         <alias field="location_Length" index="5" name=""/>
         <alias field="location_Area" index="6" name="Teritorijos plotas (kv. m)"/>
+        <alias field="plotas" index="7" name="Teritorijos plotas (kv. m)"/>
       </aliases>
       <defaults>
         <default applyOnUpdate="0" expression="" field="id"/>
@@ -1513,6 +1556,7 @@ def my_form_open(dialog, layer, feature):
         <default applyOnUpdate="0" expression="" field="source"/>
         <default applyOnUpdate="0" expression="" field="location_Length"/>
         <default applyOnUpdate="0" expression="" field="location_Area"/>
+        <default applyOnUpdate="0" expression="" field="plotas"/>
       </defaults>
       <constraints>
         <constraint constraints="3" exp_strength="0" field="id" notnull_strength="1" unique_strength="1"/>
@@ -1522,6 +1566,7 @@ def my_form_open(dialog, layer, feature):
         <constraint constraints="0" exp_strength="0" field="source" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Length" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Area" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="plotas" notnull_strength="0" unique_strength="0"/>
       </constraints>
       <constraintExpressions>
         <constraint desc="" exp="" field="id"/>
@@ -1531,6 +1576,7 @@ def my_form_open(dialog, layer, feature):
         <constraint desc="" exp="" field="source"/>
         <constraint desc="" exp="" field="location_Length"/>
         <constraint desc="" exp="" field="location_Area"/>
+        <constraint desc="" exp="" field="plotas"/>
       </constraintExpressions>
       <expressionfields/>
       <attributeactions>
@@ -1545,6 +1591,7 @@ def my_form_open(dialog, layer, feature):
           <column hidden="0" name="source" type="field" width="-1"/>
           <column hidden="0" name="location_Length" type="field" width="-1"/>
           <column hidden="0" name="location_Area" type="field" width="-1"/>
+          <column hidden="0" name="plotas" type="field" width="-1"/>
           <column hidden="1" type="actions" width="-1"/>
         </columns>
       </attributetableconfig>
@@ -1600,7 +1647,7 @@ def my_form_open(dialog, layer, feature):
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
         </attributeEditorField>
-        <attributeEditorField horizontalStretch="0" index="6" name="location_Area" showLabel="1" verticalStretch="0">
+        <attributeEditorField horizontalStretch="0" index="7" name="plotas" showLabel="1" verticalStretch="0">
           <labelStyle labelColor="" overrideLabelColor="0" overrideLabelFont="0">
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
@@ -1613,6 +1660,8 @@ def my_form_open(dialog, layer, feature):
         <field editable="1" name="location_Length"/>
         <field editable="1" name="measureTime_beginPosition"/>
         <field editable="1" name="measureTime_endPosition"/>
+        <field editable="0" name="plotas"/>
+        <field editable="0" name="plotas_kvm"/>
         <field editable="1" name="source"/>
       </editable>
       <labelOnTop>
@@ -1622,6 +1671,8 @@ def my_form_open(dialog, layer, feature):
         <field labelOnTop="0" name="location_Length"/>
         <field labelOnTop="0" name="measureTime_beginPosition"/>
         <field labelOnTop="0" name="measureTime_endPosition"/>
+        <field labelOnTop="0" name="plotas"/>
+        <field labelOnTop="0" name="plotas_kvm"/>
         <field labelOnTop="0" name="source"/>
       </labelOnTop>
       <reuseLastValuePolicy>
@@ -1631,11 +1682,13 @@ def my_form_open(dialog, layer, feature):
         <field name="location_Length" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_beginPosition" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_endPosition" reuseLastValuePolicy="NotAllowed"/>
+        <field name="plotas" reuseLastValuePolicy="NotAllowed"/>
+        <field name="plotas_kvm" reuseLastValuePolicy="NotAllowed"/>
         <field name="source" reuseLastValuePolicy="NotAllowed"/>
       </reuseLastValuePolicy>
       <dataDefinedFieldProperties/>
       <widgets/>
-      <previewExpression>"category"</previewExpression>
+      <previewExpression>COALESCE( "category", '&lt;NULL>' )</previewExpression>
       <mapTip enabled="1"></mapTip>
     </maplayer>
     <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Polygon" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="MultiPolygon">
@@ -2126,9 +2179,16 @@ def my_form_open(dialog, layer, feature):
       </selection>
       <customproperties>
         <Option type="Map">
+          <Option name="dualview/previewExpressions" type="List">
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value=""/>
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="invalid"/>
+          </Option>
           <Option name="embeddedWidgets/count" type="int" value="0"/>
-          <Option name="variableNames" type="invalid"/>
-          <Option name="variableValues" type="invalid"/>
+          <Option name="variableNames"/>
+          <Option name="variableValues"/>
         </Option>
       </customproperties>
       <blendMode>0</blendMode>
@@ -2140,7 +2200,7 @@ def my_form_open(dialog, layer, feature):
           <Option name="QgsGeometryGapCheck" type="Map">
             <Option name="allowedGapsBuffer" type="double" value="0"/>
             <Option name="allowedGapsEnabled" type="bool" value="false"/>
-            <Option name="allowedGapsLayer" type="invalid"/>
+            <Option name="allowedGapsLayer" type="QString" value=""/>
           </Option>
         </checkConfiguration>
       </geometryOptions>
@@ -2223,6 +2283,16 @@ def my_form_open(dialog, layer, feature):
             </config>
           </editWidget>
         </field>
+        <field configurationFlags="0" name="plotas">
+          <editWidget type="TextEdit">
+            <config>
+              <Option type="Map">
+                <Option name="IsMultiline" type="bool" value="false"/>
+                <Option name="UseHtml" type="bool" value="false"/>
+              </Option>
+            </config>
+          </editWidget>
+        </field>
       </fieldConfiguration>
       <aliases>
         <alias field="id" index="0" name="ID"/>
@@ -2232,6 +2302,7 @@ def my_form_open(dialog, layer, feature):
         <alias field="source" index="4" name=""/>
         <alias field="location_Length" index="5" name=""/>
         <alias field="location_Area" index="6" name="Teritorijos plotas (kv. m)"/>
+        <alias field="plotas" index="7" name="Teritorijos plotas (kv. m)"/>
       </aliases>
       <defaults>
         <default applyOnUpdate="0" expression="" field="id"/>
@@ -2241,6 +2312,7 @@ def my_form_open(dialog, layer, feature):
         <default applyOnUpdate="0" expression="" field="source"/>
         <default applyOnUpdate="0" expression="" field="location_Length"/>
         <default applyOnUpdate="0" expression="" field="location_Area"/>
+        <default applyOnUpdate="0" expression="" field="plotas"/>
       </defaults>
       <constraints>
         <constraint constraints="3" exp_strength="0" field="id" notnull_strength="1" unique_strength="1"/>
@@ -2250,6 +2322,7 @@ def my_form_open(dialog, layer, feature):
         <constraint constraints="0" exp_strength="0" field="source" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Length" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Area" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="plotas" notnull_strength="0" unique_strength="0"/>
       </constraints>
       <constraintExpressions>
         <constraint desc="" exp="" field="id"/>
@@ -2259,6 +2332,7 @@ def my_form_open(dialog, layer, feature):
         <constraint desc="" exp="" field="source"/>
         <constraint desc="" exp="" field="location_Length"/>
         <constraint desc="" exp="" field="location_Area"/>
+        <constraint desc="" exp="" field="plotas"/>
       </constraintExpressions>
       <expressionfields/>
       <attributeactions>
@@ -2273,6 +2347,7 @@ def my_form_open(dialog, layer, feature):
           <column hidden="0" name="source" type="field" width="-1"/>
           <column hidden="0" name="location_Length" type="field" width="-1"/>
           <column hidden="0" name="location_Area" type="field" width="-1"/>
+          <column hidden="0" name="plotas" type="field" width="-1"/>
           <column hidden="1" type="actions" width="-1"/>
         </columns>
       </attributetableconfig>
@@ -2328,7 +2403,7 @@ def my_form_open(dialog, layer, feature):
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
         </attributeEditorField>
-        <attributeEditorField horizontalStretch="0" index="6" name="location_Area" showLabel="1" verticalStretch="0">
+        <attributeEditorField horizontalStretch="0" index="7" name="plotas" showLabel="1" verticalStretch="0">
           <labelStyle labelColor="" overrideLabelColor="0" overrideLabelFont="0">
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
@@ -2341,6 +2416,8 @@ def my_form_open(dialog, layer, feature):
         <field editable="1" name="location_Length"/>
         <field editable="1" name="measureTime_beginPosition"/>
         <field editable="1" name="measureTime_endPosition"/>
+        <field editable="0" name="plotas"/>
+        <field editable="0" name="plotas_kvm"/>
         <field editable="1" name="source"/>
       </editable>
       <labelOnTop>
@@ -2350,6 +2427,8 @@ def my_form_open(dialog, layer, feature):
         <field labelOnTop="0" name="location_Length"/>
         <field labelOnTop="0" name="measureTime_beginPosition"/>
         <field labelOnTop="0" name="measureTime_endPosition"/>
+        <field labelOnTop="0" name="plotas"/>
+        <field labelOnTop="0" name="plotas_kvm"/>
         <field labelOnTop="0" name="source"/>
       </labelOnTop>
       <reuseLastValuePolicy>
@@ -2359,11 +2438,13 @@ def my_form_open(dialog, layer, feature):
         <field name="location_Length" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_beginPosition" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_endPosition" reuseLastValuePolicy="NotAllowed"/>
+        <field name="plotas" reuseLastValuePolicy="NotAllowed"/>
+        <field name="plotas_kvm" reuseLastValuePolicy="NotAllowed"/>
         <field name="source" reuseLastValuePolicy="NotAllowed"/>
       </reuseLastValuePolicy>
       <dataDefinedFieldProperties/>
       <widgets/>
-      <previewExpression>"category"</previewExpression>
+      <previewExpression>COALESCE( "category", '&lt;NULL>' )</previewExpression>
       <mapTip enabled="1"></mapTip>
     </maplayer>
     <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Polygon" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="MultiPolygon">
@@ -2918,9 +2999,14 @@ def my_form_open(dialog, layer, feature):
       </selection>
       <customproperties>
         <Option type="Map">
+          <Option name="dualview/previewExpressions" type="List">
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value="COALESCE( &quot;category&quot;, '&lt;NULL>' )"/>
+            <Option type="invalid"/>
+          </Option>
           <Option name="embeddedWidgets/count" type="int" value="0"/>
-          <Option name="variableNames" type="invalid"/>
-          <Option name="variableValues" type="invalid"/>
+          <Option name="variableNames"/>
+          <Option name="variableValues"/>
         </Option>
       </customproperties>
       <blendMode>0</blendMode>
@@ -2932,7 +3018,7 @@ def my_form_open(dialog, layer, feature):
           <Option name="QgsGeometryGapCheck" type="Map">
             <Option name="allowedGapsBuffer" type="double" value="0"/>
             <Option name="allowedGapsEnabled" type="bool" value="false"/>
-            <Option name="allowedGapsLayer" type="invalid"/>
+            <Option name="allowedGapsLayer" type="QString" value=""/>
           </Option>
         </checkConfiguration>
       </geometryOptions>
@@ -3015,6 +3101,16 @@ def my_form_open(dialog, layer, feature):
             </config>
           </editWidget>
         </field>
+        <field configurationFlags="0" name="plotas">
+          <editWidget type="TextEdit">
+            <config>
+              <Option type="Map">
+                <Option name="IsMultiline" type="bool" value="false"/>
+                <Option name="UseHtml" type="bool" value="false"/>
+              </Option>
+            </config>
+          </editWidget>
+        </field>
       </fieldConfiguration>
       <aliases>
         <alias field="id" index="0" name="ID"/>
@@ -3024,6 +3120,7 @@ def my_form_open(dialog, layer, feature):
         <alias field="source" index="4" name=""/>
         <alias field="location_Length" index="5" name=""/>
         <alias field="location_Area" index="6" name="Teritorijos plotas (kv. m)"/>
+        <alias field="plotas" index="7" name="Teritorijos plotas (kv. m)"/>
       </aliases>
       <defaults>
         <default applyOnUpdate="0" expression="" field="id"/>
@@ -3033,6 +3130,7 @@ def my_form_open(dialog, layer, feature):
         <default applyOnUpdate="0" expression="" field="source"/>
         <default applyOnUpdate="0" expression="" field="location_Length"/>
         <default applyOnUpdate="0" expression="" field="location_Area"/>
+        <default applyOnUpdate="0" expression="" field="plotas"/>
       </defaults>
       <constraints>
         <constraint constraints="3" exp_strength="0" field="id" notnull_strength="1" unique_strength="1"/>
@@ -3042,6 +3140,7 @@ def my_form_open(dialog, layer, feature):
         <constraint constraints="0" exp_strength="0" field="source" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Length" notnull_strength="0" unique_strength="0"/>
         <constraint constraints="0" exp_strength="0" field="location_Area" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="plotas" notnull_strength="0" unique_strength="0"/>
       </constraints>
       <constraintExpressions>
         <constraint desc="" exp="" field="id"/>
@@ -3051,6 +3150,7 @@ def my_form_open(dialog, layer, feature):
         <constraint desc="" exp="" field="source"/>
         <constraint desc="" exp="" field="location_Length"/>
         <constraint desc="" exp="" field="location_Area"/>
+        <constraint desc="" exp="" field="plotas"/>
       </constraintExpressions>
       <expressionfields/>
       <attributeactions>
@@ -3065,6 +3165,7 @@ def my_form_open(dialog, layer, feature):
           <column hidden="0" name="source" type="field" width="-1"/>
           <column hidden="0" name="location_Length" type="field" width="-1"/>
           <column hidden="0" name="location_Area" type="field" width="-1"/>
+          <column hidden="0" name="plotas" type="field" width="-1"/>
           <column hidden="1" type="actions" width="-1"/>
         </columns>
       </attributetableconfig>
@@ -3120,7 +3221,7 @@ def my_form_open(dialog, layer, feature):
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
         </attributeEditorField>
-        <attributeEditorField horizontalStretch="0" index="6" name="location_Area" showLabel="1" verticalStretch="0">
+        <attributeEditorField horizontalStretch="0" index="7" name="plotas" showLabel="1" verticalStretch="0">
           <labelStyle labelColor="" overrideLabelColor="0" overrideLabelFont="0">
             <labelFont bold="0" description="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" italic="0" strikethrough="0" style="" underline="0"/>
           </labelStyle>
@@ -3133,6 +3234,8 @@ def my_form_open(dialog, layer, feature):
         <field editable="1" name="location_Length"/>
         <field editable="1" name="measureTime_beginPosition"/>
         <field editable="1" name="measureTime_endPosition"/>
+        <field editable="0" name="plotas"/>
+        <field editable="0" name="pltoas_kvm"/>
         <field editable="1" name="source"/>
       </editable>
       <labelOnTop>
@@ -3142,6 +3245,8 @@ def my_form_open(dialog, layer, feature):
         <field labelOnTop="0" name="location_Length"/>
         <field labelOnTop="0" name="measureTime_beginPosition"/>
         <field labelOnTop="0" name="measureTime_endPosition"/>
+        <field labelOnTop="0" name="plotas"/>
+        <field labelOnTop="0" name="pltoas_kvm"/>
         <field labelOnTop="0" name="source"/>
       </labelOnTop>
       <reuseLastValuePolicy>
@@ -3151,11 +3256,13 @@ def my_form_open(dialog, layer, feature):
         <field name="location_Length" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_beginPosition" reuseLastValuePolicy="NotAllowed"/>
         <field name="measureTime_endPosition" reuseLastValuePolicy="NotAllowed"/>
+        <field name="plotas" reuseLastValuePolicy="NotAllowed"/>
+        <field name="pltoas_kvm" reuseLastValuePolicy="NotAllowed"/>
         <field name="source" reuseLastValuePolicy="NotAllowed"/>
       </reuseLastValuePolicy>
       <dataDefinedFieldProperties/>
       <widgets/>
-      <previewExpression>"category"</previewExpression>
+      <previewExpression>COALESCE( "category", '&lt;NULL>' )</previewExpression>
       <mapTip enabled="1"></mapTip>
     </maplayer>
   </projectlayers>
@@ -3324,7 +3431,7 @@ Duomenų savivinkas - (c) Nacionalinis visuomenės sveikatos centras prie Sveika
   <Sensors/>
   <ProjectViewSettings UseProjectScales="0" rotation="0">
     <Scales/>
-    <DefaultViewExtent xmax="2811304.28842940321192145" xmin="2809157.83991771610453725" ymax="7281527.9844806082546711" ymin="7279214.19665466621518135">
+    <DefaultViewExtent xmax="2810105.2378814946860075" xmin="2808093.94804670475423336" ymax="7281465.63449572492390871" ymin="7279151.84666978288441896">
       <spatialrefsys nativeFormat="Wkt">
         <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
         <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
@@ -3338,7 +3445,7 @@ Duomenų savivinkas - (c) Nacionalinis visuomenės sveikatos centras prie Sveika
       </spatialrefsys>
     </DefaultViewExtent>
   </ProjectViewSettings>
-  <ProjectStyleSettings DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1" colorModel="Rgb" iccProfileId="attachment:///QGIS4-EMjvay" projectStyleId="attachment:///PrKfcX_styles.db">
+  <ProjectStyleSettings DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1" colorModel="Rgb" iccProfileId="attachment:///QGIS4-EMjvay" projectStyleId="attachment:///aWRrUL_styles.db">
     <databases/>
   </ProjectStyleSettings>
   <ProjectTimeSettings cumulativeTemporalRange="0" frameRate="1" timeStep="1" timeStepUnit="h" totalMovieFrames="100"/>
@@ -3389,7 +3496,7 @@ Duomenų savivinkas - (c) Nacionalinis visuomenės sveikatos centras prie Sveika
       </spatialrefsys>
     </CoordinateCustomCrs>
   </ProjectDisplaySettings>
-  <ProjectGpsSettings autoAddTrackVertices="0" autoCommitFeatures="0" destinationFollowsActiveLayer="1" destinationLayer="pramone_triuksmas_f1e21f8d_80f6_405b_96a1_a9e5b0a821a3" destinationLayerName="Pramonės sukeltas triukšmas" destinationLayerProvider="postgres" destinationLayerSource="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;pramone_triuksmas&quot; (geom)">
+  <ProjectGpsSettings autoAddTrackVertices="0" autoCommitFeatures="0" destinationFollowsActiveLayer="1" destinationLayer="gelezinkeliai_triuksmas_7e57472f_cf01_463b_8a1d_82d51d8b6e13" destinationLayerName="Geležinkelių sukeltas triukšmas" destinationLayerProvider="postgres" destinationLayerSource="service='qgis_server_docker' key='id' srid=3857 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;gelezinkeliai_triuksmas&quot; (geom)">
     <timeStampFields/>
   </ProjectGpsSettings>
 </qgis>
