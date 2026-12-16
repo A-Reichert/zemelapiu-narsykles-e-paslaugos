@@ -447,8 +447,3 @@ function identifyPmtiles(point) {
   }
   return results;
 }
-
-
-
-//print įskiepis
-
