@@ -1,5 +1,14 @@
-
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@^6.18.0/dist/maplibre-gl.mjs';
+
+import {
+				DPI,
+				Format,
+				MaplibreExportControl,
+				PageOrientation,
+				Size
+			} from 'https://cdn.jsdelivr.net/npm/@watergis/maplibre-gl-export@6.1.0/dist/maplibre-gl-export.es.js';
+
+
 
 const map = new maplibregl.Map({
   container: 'map',
@@ -8,6 +17,71 @@ const map = new maplibregl.Map({
   center: [25.307, 54.711],
   zoom: 10.09
 });
+
+
+//geocoder iskiepis
+
+const geocoderApi = {
+    forwardGeocode: async (config) => {
+        const features = [];
+        try {
+            const request =
+        `https://nominatim.openstreetmap.org/search?q=${
+            config.query
+        }&format=geojson&polygon_geojson=1&addressdetails=1`;
+            const response = await fetch(request);
+            const geojson = await response.json();
+            for (const feature of geojson.features) {
+                const center = [
+                    feature.bbox[0] +
+                (feature.bbox[2] - feature.bbox[0]) / 2,
+                    feature.bbox[1] +
+                (feature.bbox[3] - feature.bbox[1]) / 2
+                ];
+                const point = {
+                    type: 'Feature',
+                    geometry: {
+                        type: 'Point',
+                        coordinates: center
+                    },
+                    place_name: feature.properties.display_name,
+                    properties: feature.properties,
+                    text: feature.properties.display_name,
+                    place_type: ['place'],
+                    center
+                };
+                features.push(point);
+            }
+        } catch (e) {
+            console.error(`Failed to forwardGeocode with error: ${e}`);
+        }
+
+        return {
+            features
+        };
+    }
+};
+map.addControl(
+    new MaplibreGeocoder(geocoderApi, {
+        maplibregl,
+        placeholder: 'Ieškoti...'
+    }),
+    "top-left"
+);
+
+
+
+//print iskiepio mygtukas
+map.addControl(
+				new MaplibreExportControl({
+					PageSize: Size.A4,
+					PageOrientation: PageOrientation.Landscape,
+					Format: Format.PNG,
+					DPI: DPI[300],
+					Local: 'en'
+				}),
+				"top-left"
+			);
 
 // paspaudus ant žemėlapio, atsiranda popup su koordinatėmis
 
@@ -18,20 +92,6 @@ const map = new maplibregl.Map({
     .addTo(map);
 }); */
 
-//vietoj demonstruoto .setText naudojamas .setHTML
-/* 
-map.on("click", (e) => {
-    const { lng, lat } = e.lngLat;
-
-    new maplibregl.Popup()
-        .setLngLat(e.lngLat)
-        .setHTML(`
-            <b>Koordinatės</b><br>
-            Platuma: ${lat.toFixed(5)}°<br>
-            Ilguma: ${lng.toFixed(5)}°
-        `)
-        .addTo(map);
-}); */
 
 //pridedamas navigation control zoom (css dokumente pakeiciama jo padetis)
 
@@ -387,3 +447,8 @@ function identifyPmtiles(point) {
   }
   return results;
 }
+
+
+
+//print įskiepis
+

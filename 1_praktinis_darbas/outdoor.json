@@ -1771,7 +1771,7 @@
         "text-anchor": "top",
         "text-offset": [0, 0.6],
         "icon-image": "park",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-padding": 1,
         "visibility": "visible"
       },
@@ -1857,7 +1857,7 @@
       "layout": {
         "symbol-placement": "line-center",
         "text-field": "{name}",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-letter-spacing": {
           "property": "letter_spacing",
           "type": "identity"
@@ -1882,7 +1882,7 @@
       "filter": ["all"],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-size": {"property": "font_size", "type": "identity"},
         "text-letter-spacing": {
           "property": "letter_spacing",
@@ -1932,7 +1932,7 @@
       "filter": ["any", ["==", "kind", "hamlet"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-max-width": 10,
         "text-letter-spacing": 0.1,
         "text-size": {"stops": [[8, 8], [14, 13]]},
@@ -2054,7 +2054,7 @@
         "text-field": "{name}",
         "symbol-placement": "line",
         "text-rotation-alignment": "auto",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-padding": 5,
         "text-allow-overlap": false,
         "text-ignore-placement": false,
@@ -2104,7 +2104,7 @@
         "text-anchor": "bottom",
         "text-size": 12,
         "text-allow-overlap": false,
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-letter-spacing": 0.1,
         "text-max-angle": 60
       },
@@ -2124,7 +2124,7 @@
       "filter": ["all", ["==", "kind", "spring"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-size": 12,
         "text-max-width": 100,
         "text-radial-offset": 0.5,
@@ -2150,7 +2150,7 @@
         "text-size": 12,
         "text-max-width": 9,
         "text-anchor": "top",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-padding": 1
       },
       "paint": {
@@ -2192,7 +2192,7 @@
       "filter": ["all", ["in", "kind", "watermill", "worship_christian"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-size": 12,
         "text-variable-anchor": ["left", "top", "bottom", "right"],
         "text-radial-offset": 1.1,
@@ -2216,7 +2216,7 @@
       "filter": ["all", ["in", "kind", "hillfort", "manor"]],
       "layout": {
         "text-field": "{name}",
-        "text-font": ["Roboto Italic"],
+        "text-font": ["Roboto Condensed Italic"],
         "text-size": 12,
         "text-variable-anchor": ["left", "top", "bottom", "right"],
         "text-radial-offset": 0.7,
