@@ -291,9 +291,6 @@ async function togglePmtilesLayer(event) {
     }
   });
 
-
-  //pameginti sukurti pattern ir uzdeti skirtingom rusim
-
 }
 
 const invazines_rusys = document.getElementById("invazines_rusys");
@@ -380,7 +377,7 @@ function createPopupHtml(results) {
 // WMS identifikavimas
 
 function getFeatureInfoUrl(wmsUrl, point) {
-  // Mažas 11x11 pikselių kvadratas aplink paspaustą tašką
+  // Mažas 20x20 pikselių kvadratas aplink paspaustą tašką
   const southWest = map.unproject([point.x - 10, point.y + 10]);
   const northEast = map.unproject([point.x + 10, point.y - 10]);
 
